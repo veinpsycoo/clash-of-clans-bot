@@ -2,10 +2,10 @@
 
 cocbot is a Clash of Clans bot that automates farming, attacks, wall upgrades, and laboratory research on your Android device or PC while you sleep.
 
-**Website:** [https://clashofclansbot.com/](https://clashofclansbot.com/)  
-**Download:** [https://clashofclansbot.com/indir/](https://clashofclansbot.com/indir/)  
-**Türkçe:** [https://clashofclansbot.com/](https://clashofclansbot.com/)  
-**English:** [https://clashofclansbot.com/en/](https://clashofclansbot.com/en/)
+**Website:** [https://getcocbot.com/](https://getcocbot.com/)  
+**Download:** [https://getcocbot.com/indir/](https://getcocbot.com/indir/)  
+**Türkçe:** [https://getcocbot.com/tr/](https://getcocbot.com/tr/)  
+**English:** [https://getcocbot.com/en/](https://getcocbot.com/en/)
 
 ![Clash of Clans Bot cocbot panel](img/cocbot-panel-tr.jpg)
 
@@ -40,23 +40,23 @@ cocbot is a Clash of Clans bot that automates farming, attacks, wall upgrades, a
 
 ## Install
 
-**Android (APK):** Download the APK from the [download page](https://clashofclansbot.com/indir/), allow installs from unknown sources, install, then enter your license key. No emulator needed.
+**Android (APK):** Download the APK from the [download page](https://getcocbot.com/indir/), allow installs from unknown sources, install, then enter your license key. No emulator needed.
 
-**Windows PC:** Install LDPlayer, download the local panel from the [download page](https://clashofclansbot.com/indir/), enter your license key, and press Start — the bot opens the game itself.
+**Windows PC:** Install LDPlayer, download the local panel from the [download page](https://getcocbot.com/indir/), enter your license key, and press Start — the bot opens the game itself.
 
 A 1-day free trial code and step-by-step setup guide are on the download page.
 
 ## Pricing
 
-1-day free trial with all features · monthly 199 TL · lifetime 1,499 TL (one-time). Current prices: [clashofclansbot.com/fiyatlar](https://clashofclansbot.com/fiyatlar/)
+1-day free trial with all features · monthly US$14.99 · yearly US$99.99 (Android and PC). Current prices: [getcocbot.com/en/pricing](https://getcocbot.com/en/pricing/)
 
 ## Screenshots
 
-Current version: **0.1-1114s**
+Current version: **0.1-1222b**
 
 | PC panel | Android app | Android settings |
 |---|---|---|
-| ![Clash of Clans bot PC panel](https://clashofclansbot.com/assets/panel/pc2-en.webp) | ![CoC bot Android app start stop](https://clashofclansbot.com/assets/panel/app2-top-en.webp) | ![CoC bot Android settings](https://clashofclansbot.com/assets/panel/app2-set-en.webp) |
+| ![Clash of Clans bot PC panel](https://getcocbot.com/assets/current-panel-20261202/en-desktop.webp) | ![CoC bot Android app start stop](https://getcocbot.com/assets/current-panel-20261202/en-mobile.webp) | ![CoC bot Android settings](https://getcocbot.com/assets/current-panel-20261202/en-settings.webp) |
 
 ## Telegram control
 
@@ -111,7 +111,7 @@ English, Turkish, Spanish, Portuguese, Russian, Arabic, Indonesian, German, and 
 *   Mücevher yalnız senin işaretlediğin onay kutusuyla harcanır
 *   9 dilde arayüz, telefonda APK, PC'de LDPlayer paneli
 
-**İndir:** [https://clashofclansbot.com/indir/](https://clashofclansbot.com/indir/) · **Fiyat:** 1 gün ücretsiz deneme, aylık 199 TL, ömür boyu 1.499 TL ([fiyatlar](https://clashofclansbot.com/fiyatlar/))
+**İndir:** [https://getcocbot.com/indir/](https://getcocbot.com/indir/) · **Fiyat:** 1 gün ücretsiz deneme, Android ve PC için havaleyle aylık 249 TL (kartla 399 TL), yıllık 2.299 TL (kartla 2.859 TL) ([fiyatlar](https://getcocbot.com/fiyatlar/))
 
 ### Telefonda mı PC'de mi çalışır?
 
@@ -131,6 +131,6 @@ cocbot is an independent tool and is not affiliated with, endorsed by or sponsor
 
 ## Links
 
-- Website: [clashofclansbot.com](https://clashofclansbot.com/)
-- English: [clashofclansbot.com/en](https://clashofclansbot.com/en/)
-- Download / İndir: [clashofclansbot.com/indir](https://clashofclansbot.com/indir/)
+- Website: [getcocbot.com](https://getcocbot.com/)
+- English: [getcocbot.com/en](https://getcocbot.com/en/)
+- Download / İndir: [getcocbot.com/indir](https://getcocbot.com/indir/)
