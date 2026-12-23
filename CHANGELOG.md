@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1223k (2026-12-23)
+
+*   Multiple accounts: the bot now scrolls the account list and also switches to accounts that did not fit on the screen.
+*   The Telegram connection code is renewed after each connection.
+
 ## 0.1-1223j (2026-12-23)
 
 *   One license now works on one device; a second device sees a notice in the app.
@@ -85,8 +90,3 @@ Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot fo
 
 *   Fixed: on some maps the grass above a card was mistaken for a health bar, so a ready hero (e.g. Minion Prince) was skipped in attacks.
 *   Ready heroes are now read correctly and deployed.
-
-## 0.1-1217b (2026-12-17)
-
-*   With the loot filter on, the bot no longer stops right away if it can't confirm leaving the scouting screen; it safely retries a few times.
-*   Then it continues by itself, no restart needed.
