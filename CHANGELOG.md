@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1224a (2026-12-24)
+
+*   The app has been redesigned: one big Start button, 3D buttons and four tabs.
+*   New language picker and update screen; settings are now grouped.
+
 ## 0.1-1223k (2026-12-23)
 
 *   Multiple accounts: the bot now scrolls the account list and also switches to accounts that did not fit on the screen.
@@ -85,8 +90,3 @@ Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot fo
 
 *   On tablets, if wall upgrades are skipped, the bot now reports the exact reason to us; we'll use these logs for the fix.
 *   Attack and upgrade behavior is unchanged.
-
-## 0.1-1217c (2026-12-17)
-
-*   Fixed: on some maps the grass above a card was mistaken for a health bar, so a ready hero (e.g. Minion Prince) was skipped in attacks.
-*   Ready heroes are now read correctly and deployed.
