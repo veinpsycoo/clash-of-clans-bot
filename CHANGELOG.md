@@ -2,6 +2,12 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1223i (2026-12-23)
+
+*   The long wall search on some phones is shorter; the bot now recognizes the end of the list.
+*   The in-game guide window on the right side is now passed, so the bot no longer gets stuck.
+*   License check strengthened; you need internet when entering a new code.
+
 ## 0.1-1223h (2026-12-23)
 
 *   Fixed walls not being upgraded with full storages.
@@ -85,8 +91,3 @@ Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot fo
 *   If the phone closes cocbot in the background, the bot now resumes by itself within seconds (Android 11+).
 *   If a hero doesn't land at the first point, the bot now tries another point (fixes the queen not being deployed).
 *   On some phones walls weren't upgraded because the builder count couldn't be read; reading is improved.
-
-## 0.1-1216a (2026-12-16)
-
-*   After stopping the bot, the floating cocbot button stayed on screen (in the game and in settings). Now it disappears when you press Stop.
-*   If the phone screen turns off or locks while the bot runs, the bot now says so clearly instead of "connection lost": unlock it, press Stop and Start. We recommend keeping the screen on while the bot runs.
