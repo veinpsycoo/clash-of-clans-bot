@@ -1,6 +1,16 @@
 # Clash of Clans Bot (cocbot) — CoC Bot for Android & PC
 
-cocbot is a Clash of Clans bot that automates farming, attacks, wall upgrades, and laboratory research on your Android device or PC while you sleep.
+cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK: no PC, no emulator and no root needed. It reads the game screen and taps for you: farming, attacks, wall and building upgrades, and laboratory research. It is actively updated in 2026; the latest release is **0.1-1223f** (23 December 2026).
+
+| At a glance | |
+|---|---|
+| Runs on | Android 8.0+ phone or tablet (APK, 64-bit), PC with LDPlayer, iPhone and iPad through the iOS Cloud Plan |
+| Root | Not required |
+| Game languages | 22, including English, Spanish, French, German, Italian, Portuguese, Polish, Russian, Turkish, Arabic, Persian and Indonesian |
+| Free trial | 1 day, all features |
+| Price | US$24.99 a month or US$109.99 a year (Android and PC) |
+| Latest release | 0.1-1223f, 23 December 2026 |
+| Publisher | Independent software, not affiliated with Supercell |
 
 **Website:** [https://getcocbot.com/](https://getcocbot.com/)  
 **Download:** [https://getcocbot.com/indir/](https://getcocbot.com/indir/)  
@@ -8,6 +18,16 @@ cocbot is a Clash of Clans bot that automates farming, attacks, wall upgrades, a
 **English:** [https://getcocbot.com/en/](https://getcocbot.com/en/)
 
 ![Clash of Clans Bot cocbot panel](img/cocbot-panel-tr.jpg)
+
+## Latest release: 0.1-1223f (23 December 2026)
+
+*   Faster screen and card recognition on slow phones: the army lands sooner.
+*   Air defenses are now found on high-level bases, so lightning spells are used there.
+*   Fixed confirmed ranked attacks sometimes being wasted.
+*   Prices and building names in the upgrade list no longer get mixed up; skipped upgrades go through.
+*   Fixed skipped wall rounds and the village not being recognized on wide screens.
+
+All versions: [CHANGELOG](CHANGELOG.md) · [release notes](https://getcocbot.com/en/release-notes/)
 
 ## Features
 
@@ -34,7 +54,7 @@ cocbot is a Clash of Clans bot that automates farming, attacks, wall upgrades, a
 1.  **Scan:** The bot reads the opponent's loot and checks bases individually to avoid wasting time.
 2.  **Filter:** It skips any village that does not meet the minimum loot filter criteria and uses available troops from the bottom bar.
 3.  **Spread:** The army is distributed around the village at 9 specific points.
-4.  **Strike:** It identifies Air Defenses and drops 3 Lightning Spells on each. It utilizes Clan Castle lightning, Siege Machines, and hero abilities at optimal moments.
+4.  **Strike:** It finds Air Defenses and drops Lightning Spells on them; how many depends on the spell level, usually 3 to 5. It utilizes Clan Castle lightning, Siege Machines, and hero abilities at optimal moments.
 5.  **Spend:** Full storages are spent on walls, building upgrades, hero upgrades, and Laboratory research, with verification of spending.
 
 
@@ -48,11 +68,11 @@ A 1-day free trial code and step-by-step setup guide are on the download page.
 
 ## Pricing
 
-1-day free trial with all features · monthly US$14.99 · yearly US$99.99 (Android and PC). Current prices: [getcocbot.com/en/pricing](https://getcocbot.com/en/pricing/)
+1-day free trial with all features · monthly US$24.99 · yearly US$109.99 (Android and PC) · iOS Cloud Plan US$29.99 a month, US$209 a year. Current prices: [getcocbot.com/en/pricing](https://getcocbot.com/en/pricing/)
 
 ## Screenshots
 
-Current version: **0.1-1222b**
+Current version: **0.1-1223f**
 
 | PC panel | Android app | Android settings |
 |---|---|---|
@@ -97,21 +117,29 @@ Cycles through the accounts saved on the device, one after another.
 
 Message us on WhatsApp for support in Turkish. Updates ship quickly.
 
+### Which game languages are supported?
+
+22: the bot recognizes the game in English, Turkish, Spanish, Portuguese, Russian, Arabic, Persian, Indonesian, German, French, Italian, Polish and other languages the game offers.
+
+### Does it need root?
+
+No. It uses two Android permissions: accessibility (to tap) and screen sharing (to read the game).
+
 ### Which languages does the interface support?
 
 English, Turkish, Spanish, Portuguese, Russian, Arabic, Indonesian, German, and French.
 
 ## Türkçe
 
-**cocbot**, Clash of Clans için Android ve PC'de çalışan otomatik oyun botudur; sen uyurken farm, saldırı, duvar yükseltme ve laboratuvar araştırmasını yürütür.
+**cocbot**, doğrudan Android telefonda çalışan bir Clash of Clans botudur; PC, emülatör ve root gerekmez. Oyun ekranını okur ve senin yerine dokunur: farm, saldırı, duvar ve bina yükseltme, laboratuvar araştırması. Son sürüm **0.1-1223f** (23 Aralık 2026).
 
 *   Otomatik farm ve akıllı saldırı (9 çıkarma noktası, yıldırım + kahraman yetenekleri)
 *   Duvar ve bina yükseltme, laboratuvar sırası
 *   Telegram kontrolü: `/durum`, `/baslat`, `/durdur`
 *   Mücevher yalnız senin işaretlediğin onay kutusuyla harcanır
-*   9 dilde arayüz, telefonda APK, PC'de LDPlayer paneli
+*   Oyunu 22 dilde tanır; arayüz 9 dilde, telefonda APK, PC'de LDPlayer paneli
 
-**İndir:** [https://getcocbot.com/indir/](https://getcocbot.com/indir/) · **Fiyat:** 1 gün ücretsiz deneme, Android ve PC için havaleyle aylık 249 TL (kartla 399 TL), yıllık 2.299 TL (kartla 2.859 TL) ([fiyatlar](https://getcocbot.com/fiyatlar/))
+**İndir:** [https://getcocbot.com/indir/](https://getcocbot.com/indir/) · **Fiyat:** 1 gün ücretsiz deneme, Android ve PC için havaleyle aylık 399 TL (kartla 549 TL), yıllık 2.449 TL (kartla 3.009 TL) ([fiyatlar](https://getcocbot.com/fiyatlar/))
 
 ### Telefonda mı PC'de mi çalışır?
 
