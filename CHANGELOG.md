@@ -2,6 +2,13 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1223h (2026-12-23)
+
+*   Fixed walls not being upgraded with full storages.
+*   Walls and suggested upgrades are found even when the in-game list is sorted; the bot turns the sorting off.
+*   Free new walls are now placed.
+*   The list stays open while buying several walls, so the wall step is shorter.
+
 ## 0.1-1223g (2026-12-23)
 
 *   Faster screen and card recognition on slow phones: the army lands sooner.
@@ -83,7 +90,3 @@ Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot fo
 
 *   After stopping the bot, the floating cocbot button stayed on screen (in the game and in settings). Now it disappears when you press Stop.
 *   If the phone screen turns off or locks while the bot runs, the bot now says so clearly instead of "connection lost": unlock it, press Stop and Start. We recommend keeping the screen on while the bot runs.
-
-## 0.1-1215a (2026-12-15)
-
-*   In Ranked battles, when the game showed the "Your army has empty space" warning, the bot got stuck on that window and could not attack. Now it presses Cancel, doesn't waste an attack with an incomplete army, switches to normal battles for 30 minutes and tells you to fill your army.
