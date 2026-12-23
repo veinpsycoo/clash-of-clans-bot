@@ -2,13 +2,14 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
-## 0.1-1223f (2026-12-23)
+## 0.1-1223g (2026-12-23)
 
 *   Faster screen and card recognition on slow phones: the army lands sooner.
 *   Air defenses are now found on high-level bases, so lightning is used.
 *   Fixed confirmed ranked attacks sometimes being wasted.
 *   Prices and buildings in the upgrade list no longer get mixed up.
-*   No more skipped wall rounds; wide-screen villages are recognized.
+*   No more skipped wall rounds.
+*   The app uses less mobile data and storage.
 
 ## 0.1-1222b (2026-12-22)
 
