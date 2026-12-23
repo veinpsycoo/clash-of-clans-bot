@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1223j (2026-12-23)
+
+*   One license now works on one device; a second device sees a notice in the app.
+*   If you changed your phone, write to us with the Support button.
+
 ## 0.1-1223i (2026-12-23)
 
 *   The long wall search on some phones is shorter; the bot now recognizes the end of the list.
@@ -85,9 +90,3 @@ Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot fo
 
 *   With the loot filter on, the bot no longer stops right away if it can't confirm leaving the scouting screen; it safely retries a few times.
 *   Then it continues by itself, no restart needed.
-
-## 0.1-1217a (2026-12-17)
-
-*   If the phone closes cocbot in the background, the bot now resumes by itself within seconds (Android 11+).
-*   If a hero doesn't land at the first point, the bot now tries another point (fixes the queen not being deployed).
-*   On some phones walls weren't upgraded because the builder count couldn't be read; reading is improved.
