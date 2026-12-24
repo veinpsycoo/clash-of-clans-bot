@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1224b (2026-12-24)
+
+*   Walls: the bot no longer gives up at the confirmation window after selecting a wall; it continues one wall at a time.
+*   Shorter wall search: the list is no longer scanned from the start after every wall.
+
 ## 0.1-1224a (2026-12-24)
 
 *   The app has been redesigned: one big Start button, 3D buttons and four tabs.
@@ -85,8 +90,3 @@ Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot fo
 
 *   When the game shows the "New Content / Reload" window, the bot now taps Reload itself and keeps attacking.
 *   Only this window is tapped; payment and gem windows are never touched.
-
-## 0.1-1218a (2026-12-18)
-
-*   On tablets, if wall upgrades are skipped, the bot now reports the exact reason to us; we'll use these logs for the fix.
-*   Attack and upgrade behavior is unchanged.
