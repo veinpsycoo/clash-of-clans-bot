@@ -2,6 +2,13 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1225b (2026-12-25)
+
+*   Multiple accounts: switching to accounts further down the list is fixed.
+*   If the game gets stuck while starting or the screen image freezes, the bot restarts the game and renews the image by itself.
+*   The goblin gem offer shown when the laboratory is busy is now closed; no gems are spent.
+*   Walls: when the game language is Turkish, several walls are upgraded with one confirmation.
+
 ## 0.1-1224b (2026-12-24)
 
 *   Walls: the bot no longer gives up at the confirmation window after selecting a wall; it continues one wall at a time.
