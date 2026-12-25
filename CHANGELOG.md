@@ -2,6 +2,12 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1226a (2026-12-26)
+
+*   The bot button on top of the game is twice as big; it is now much easier to tap and open the panel.
+*   On OPPO, realme and OnePlus phones the bot uses less processor power during battles.
+*   If the app restarts in the middle of a battle, the bot waits for the battle to end and carries on.
+
 ## 0.1-1225b (2026-12-25)
 
 *   Multiple accounts: switching to accounts further down the list is fixed.
