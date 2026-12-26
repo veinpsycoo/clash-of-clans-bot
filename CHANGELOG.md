@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1226b (2026-12-26)
+
+*   On reward and tutorial screens the bot does not press a button that shows gems.
+*   Before placing a new building or wall, the bot checks the list row again at the last moment and does not tap if it has changed.
+
 ## 0.1-1226a (2026-12-26)
 
 *   The bot button on top of the game is twice as big; it is now much easier to tap and open the panel.

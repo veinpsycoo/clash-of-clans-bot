@@ -1,6 +1,6 @@
 # Clash of Clans Bot (cocbot) — CoC Bot for Android & PC
 
-cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK: no PC, no emulator and no root needed. It reads the game screen and taps for you: farming, attacks, wall and building upgrades, and laboratory research. It is actively updated in 2026; the latest release is **0.1-1226a** (26 December 2026).
+cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK: no PC, no emulator and no root needed. It reads the game screen and taps for you: farming, attacks, wall and building upgrades, and laboratory research. It is actively updated in 2026; the latest release is **0.1-1226b** (26 December 2026).
 
 | At a glance | |
 |---|---|
@@ -9,7 +9,7 @@ cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK:
 | Game languages | 22, including English, Spanish, French, German, Italian, Portuguese, Polish, Russian, Turkish, Arabic, Persian and Indonesian |
 | Free trial | 1 day, all features |
 | Price | US$24.99 a month or US$109.99 a year (Android and PC) |
-| Latest release | 0.1-1226a, 26 December 2026 |
+| Latest release | 0.1-1226b, 26 December 2026 |
 | Publisher | Independent software, not affiliated with Supercell |
 
 **Website:** [https://getcocbot.com/](https://getcocbot.com/)  
@@ -19,8 +19,10 @@ cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK:
 
 ![cocbot Android app: home, activity and settings](https://getcocbot.com/assets/current-panel-20261224/en-desktop.webp)
 
-## Latest release: 0.1-1226a (26 December 2026)
+## Latest release: 0.1-1226b (26 December 2026)
 
+*   On reward and tutorial screens the bot does not press a button that shows gems.
+*   Before placing a new building or wall, the bot checks the list row again at the last moment and does not tap if it has changed.
 *   The bot button on top of the game is twice as big and much easier to tap.
 *   Less processor load during battles on OPPO, realme and OnePlus phones.
 *   If the app restarts in the middle of a battle, the bot waits for it to end and carries on.
@@ -83,7 +85,7 @@ A 1-day free trial code and step-by-step setup guide are on the download page.
 
 ## Screenshots
 
-Current version: **0.1-1226a**
+Current version: **0.1-1226b**
 
 | Home | Settings | Limits |
 |---|---|---|
@@ -142,7 +144,7 @@ English, Turkish, Spanish, Portuguese, Russian, Arabic, Indonesian, German, and 
 
 ## Türkçe
 
-**cocbot**, doğrudan Android telefonda çalışan bir Clash of Clans botudur; PC, emülatör ve root gerekmez. Oyun ekranını okur ve senin yerine dokunur: farm, saldırı, duvar ve bina yükseltme, laboratuvar araştırması. Son sürüm **0.1-1226a** (26 Aralık 2026).
+**cocbot**, doğrudan Android telefonda çalışan bir Clash of Clans botudur; PC, emülatör ve root gerekmez. Oyun ekranını okur ve senin yerine dokunur: farm, saldırı, duvar ve bina yükseltme, laboratuvar araştırması. Son sürüm **0.1-1226b** (26 Aralık 2026).
 
 *   Otomatik farm ve akıllı saldırı (9 çıkarma noktası, yıldırım + kahraman yetenekleri)
 *   Duvar ve bina yükseltme, laboratuvar sırası
