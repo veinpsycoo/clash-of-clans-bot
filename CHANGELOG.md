@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1226c (2026-12-26)
+
+*   Fixed walls not being upgraded while the storages were full: the bot's on-screen button covered the title of the wall window.
+*   With the game in Turkish, upgrading several walls with one confirmation now also supports 1080p and 1440p screens.
+
 ## 0.1-1226b (2026-12-26)
 
 *   On reward and tutorial screens the bot does not press a button that shows gems.
