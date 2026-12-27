@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1227c (2026-12-28)
+
+*   Large armies whose card bar does not fit on the screen: troops and spells no longer stay unused; the bot scrolls the bar and finds the Lightning, Rage and Freeze spells.
+*   Fixed walls not being upgraded while the village had unplaced decorations or buildings.
+
 ## 0.1-1227a (2026-12-27)
 
 *   Fixed the bot getting stuck without attacking when a Treasure Hunt chest appeared on 16:9 screens such as LDPlayer and cloud phones.
