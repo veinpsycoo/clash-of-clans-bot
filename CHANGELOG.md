@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1227a (2026-12-27)
+
+*   Fixed the bot getting stuck without attacking when a Treasure Hunt chest appeared on 16:9 screens such as LDPlayer and cloud phones.
+*   The bot opens the chest with the free hammers or with Skip and goes on attacking.
+
 ## 0.1-1226c (2026-12-26)
 
 *   Fixed walls not being upgraded while the storages were full: the bot's on-screen button covered the title of the wall window.
