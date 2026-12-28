@@ -2,6 +2,10 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1229a (2026-12-29)
+
+*   Fixed Totem Spells being dropped around and behind your own troops: the bot was mistaking the Totem card for Invisibility. It now recognizes Totems and places them ahead of your troops, toward the center of the village.
+
 ## 0.1-1228c (2026-12-28)
 
 *   Fixed some hero upgrades never starting: the bot's own button was covering the title of the upgrade window. It is now hidden while the bot reads that window.
