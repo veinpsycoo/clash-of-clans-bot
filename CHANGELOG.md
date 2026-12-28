@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1228a (2026-12-28)
+
+*   Fixed the bot scrolling on and on at the end of the list while choosing a wall.
+*   Support spells such as Rage no longer mistake the heroes defending the village for your own troops.
+
 ## 0.1-1227c (2026-12-28)
 
 *   Large armies whose card bar does not fit on the screen: troops and spells no longer stay unused; the bot scrolls the bar and finds the Lightning, Rage and Freeze spells.
