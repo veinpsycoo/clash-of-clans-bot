@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1228c (2026-12-28)
+
+*   Fixed some hero upgrades never starting: the bot's own button was covering the title of the upgrade window. It is now hidden while the bot reads that window.
+*   If a suggested upgrade fails twice, the bot skips it for the rest of the day and moves on to the next one instead of getting stuck.
+
 ## 0.1-1228b (2026-12-28)
 
 *   Hero abilities are no longer used on landing: the bot waits until the hero loses health, or about 15 seconds at most (no wait if automatic exit is below 70%).
