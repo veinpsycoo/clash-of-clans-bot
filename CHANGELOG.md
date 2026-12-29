@@ -2,6 +2,12 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1230b (2026-12-30)
+
+*   The bot now tries the Revive spell on every fallen hero. Before, it did not recognize the grayed-out cards of the King, Queen and Warden, and the spells were left unused.
+*   It no longer uses the Revive spell on heroes that are still alive with low health.
+*   If a hero is down and a Revive spell is left, the bot doesn't leave the battle just because the screen is quiet.
+
 ## 0.1-1230a (2026-12-29)
 
 *   After a single troop (e.g. an Ice Golem) lands, the bot moves on to the next troop instead of tapping the same card and waiting.
