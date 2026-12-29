@@ -2,6 +2,10 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1229c (2026-12-29)
+
+*   With wall upgrades on, the bot gets to its first attack sooner after you start it: it no longer searches the list for new, unplaced walls first. That search now happens on a later round.
+
 ## 0.1-1229b (2026-12-29)
 
 *   Fixed the bot often not leaving the battle when destruction reached the percentage you set. With the game in Turkish, it now also confirms the exit much faster.
