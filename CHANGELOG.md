@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1229b (2026-12-29)
+
+*   Fixed the bot often not leaving the battle when destruction reached the percentage you set. With the game in Turkish, it now also confirms the exit much faster.
+*   Less waiting on slow phones: the bot recognizes screens faster, so returning to the village after a battle takes less time.
+
 ## 0.1-1229a (2026-12-29)
 
 *   Fixed Totem Spells being dropped around and behind your own troops: the bot was mistaking the Totem card for Invisibility. It now recognizes Totems and places them ahead of your troops, toward the center of the village.

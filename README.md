@@ -1,6 +1,6 @@
 # Clash of Clans Bot (cocbot) — CoC Bot for Android & PC
 
-cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK: no PC, no emulator and no root needed. It reads the game screen and taps for you: farming, attacks, wall and building upgrades, and laboratory research. It is actively updated in 2026; the latest release is **0.1-1229a** (29 December 2026).
+cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK: no PC, no emulator and no root needed. It reads the game screen and taps for you: farming, attacks, wall and building upgrades, and laboratory research. It is actively updated in 2026; the latest release is **0.1-1229b** (29 December 2026).
 
 | At a glance | |
 |---|---|
@@ -9,7 +9,7 @@ cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK:
 | Game languages | 22, including English, Spanish, French, German, Italian, Portuguese, Polish, Russian, Turkish, Arabic, Persian and Indonesian |
 | Free trial | 1 day, all features |
 | Price | US$24.99 a month or US$109.99 a year (Android and PC) |
-| Latest release | 0.1-1229a, 29 December 2026 |
+| Latest release | 0.1-1229b, 29 December 2026 |
 | Publisher | Independent software, not affiliated with Supercell |
 
 **Website:** [https://getcocbot.com/](https://getcocbot.com/)  
@@ -19,8 +19,10 @@ cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK:
 
 ![cocbot Android app: home, activity and settings](https://getcocbot.com/assets/current-panel-20261224/en-desktop.webp)
 
-## Latest release: 0.1-1229a (29 December 2026)
+## Latest release: 0.1-1229b (29 December 2026)
 
+*   Fixed the bot often not leaving the battle when destruction reached the percentage you set. With the game in Turkish, it now also confirms the exit much faster.
+*   Less waiting on slow phones: the bot recognizes screens faster, so returning to the village after a battle takes less time.
 *   Fixed Totem Spells being dropped around and behind your own troops: the bot was mistaking the Totem card for Invisibility. It now recognizes Totems and places them ahead of your troops, toward the center of the village.
 *   Fixed some hero upgrades never starting: the bot's own button was covering the title of the upgrade window. It is now hidden while the bot reads that window.
 *   If a suggested upgrade fails twice, the bot skips it for the rest of the day and moves on to the next one instead of getting stuck.
@@ -99,7 +101,7 @@ A 1-day free trial code and step-by-step setup guide are on the download page.
 
 ## Screenshots
 
-Current version: **0.1-1229a**
+Current version: **0.1-1229b**
 
 | Home | Settings | Limits |
 |---|---|---|
@@ -158,7 +160,7 @@ English, Turkish, Spanish, Portuguese, Russian, Arabic, Indonesian, German, and 
 
 ## Türkçe
 
-**cocbot**, doğrudan Android telefonda çalışan bir Clash of Clans botudur; PC, emülatör ve root gerekmez. Oyun ekranını okur ve senin yerine dokunur: farm, saldırı, duvar ve bina yükseltme, laboratuvar araştırması. Son sürüm **0.1-1229a** (29 Aralık 2026).
+**cocbot**, doğrudan Android telefonda çalışan bir Clash of Clans botudur; PC, emülatör ve root gerekmez. Oyun ekranını okur ve senin yerine dokunur: farm, saldırı, duvar ve bina yükseltme, laboratuvar araştırması. Son sürüm **0.1-1229b** (29 Aralık 2026).
 
 *   Otomatik farm ve akıllı saldırı (9 çıkarma noktası, yıldırım + kahraman yetenekleri)
 *   Duvar ve bina yükseltme, laboratuvar sırası
