@@ -2,6 +2,12 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1230a (2026-12-29)
+
+*   After a single troop (e.g. an Ice Golem) lands, the bot moves on to the next troop instead of tapping the same card and waiting.
+*   If no troop lands in a 4-side attack, the bot tries again from two corners in the same battle instead of letting it run out.
+*   If the building list closes during a wall search, the bot no longer drags the map around. It also remembers a wall price you can't afford for up to 10 minutes after Stop/Start instead of scanning the list again right away.
+
 ## 0.1-1229c (2026-12-29)
 
 *   With wall upgrades on, the bot gets to its first attack sooner after you start it: it no longer searches the list for new, unplaced walls first. That search now happens on a later round.
