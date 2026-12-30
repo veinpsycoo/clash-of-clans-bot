@@ -2,6 +2,14 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1230d (2026-12-30)
+
+*   If you can't afford a wall after the share kept in storage, the bot remembers its price for up to 30 minutes and goes straight to the next attack instead of scanning the wall list after every battle.
+
+## 0.1-1230c (2026-12-30)
+
+*   After picking the Revive spell, the bot now waits a little longer for the card to respond on slow phones instead of giving up right away.
+
 ## 0.1-1230b (2026-12-30)
 
 *   The bot now tries the Revive spell on every fallen hero. Before, it did not recognize the grayed-out cards of the King, Queen and Warden, and the spells were left unused.
