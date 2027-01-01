@@ -2,6 +2,12 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1231a (2027-01-01)
+
+*   The card event that arrived on January 1 was stopping the bot. The bot now gets past the card pack screens on its own.
+*   The event changed the look of the Attack button, and the bot could not recognize the village. Fixed.
+*   If the connection lost window stays open for a long time, the bot reloads the game.
+
 ## 0.1-1230d (2026-12-30)
 
 *   If you can't afford a wall after the share kept in storage, the bot remembers its price for up to 30 minutes and goes straight to the next attack instead of scanning the wall list after every battle.
