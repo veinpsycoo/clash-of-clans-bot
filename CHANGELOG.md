@@ -2,6 +2,11 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1231b (2027-01-02)
+
+*   On some phones the bot took the laboratory counter for the builder counter and skipped walls even with a free builder. Fixed.
+*   After the card event, button positions were measured wrong on phones with a notch. Fixed.
+
 ## 0.1-1231a (2027-01-01)
 
 *   The card event that arrived on January 1 was stopping the bot. The bot now gets past the card pack screens on its own.
