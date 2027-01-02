@@ -9,7 +9,7 @@ cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK:
 | Game languages | 22, including English, Spanish, French, German, Italian, Portuguese, Polish, Russian, Turkish, Arabic, Persian and Indonesian |
 | Free trial | 1 day, all features |
 | Price | US$24.99 a month or US$109.99 a year (Android and PC) |
-| Latest release | 0.1-1231c, 2 January 2027 |
+| Latest release | 0.1-1231e, 2 January 2027 |
 | Publisher | Independent software, not affiliated with Supercell |
 
 **Website:** [https://getcocbot.com/](https://getcocbot.com/)  
@@ -19,13 +19,16 @@ cocbot is a Clash of Clans bot that runs directly on an Android phone as an APK:
 
 ![cocbot Android app: home, activity and settings](https://getcocbot.com/assets/current-panel-20261224/en-desktop.webp)
 
-## Latest release: 0.1-1231c (2 January 2027)
+## Latest release: 0.1-1231e (2 January 2027)
 
-*   During the card event, the card pack shown after a battle now opens faster, so the bot gets back to the village and the next battle sooner.
-*   If you start the bot while scouting an opponent, it no longer waits for a long time; it returns to the village and carries on.
+*   With the game in English, the bot could miss the wall row in the upgrade list or give up at the upgrade confirmation. Fixed.
 
 ### Earlier improvements (included)
 
+*   The bot could get stuck on the piggy bank rewards screen at the start of the month. It now recognizes the screen and taps Continue.
+*   If a reward screen stops responding, the bot reopens the game by itself.
+*   During the card event, the card pack shown after a battle now opens faster, so the bot gets back to the village and the next battle sooner.
+*   If you start the bot while scouting an opponent, it no longer waits for a long time; it returns to the village and carries on.
 *   On some phones the bot took the laboratory counter for the builder counter and skipped walls even with a free builder. Fixed.
 *   After the card event, button positions were measured wrong on phones with a notch. Fixed.
 *   The card event that arrived on January 1 was stopping the bot. The bot now gets past the card pack screens on its own.

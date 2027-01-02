@@ -2,6 +2,15 @@
 
 Release notes for [cocbot](https://getcocbot.com/en/), the Clash of Clans bot for Android and PC. New versions are offered inside the app; the full history is on the [release notes page](https://getcocbot.com/en/release-notes/).
 
+## 0.1-1231e (2027-01-02)
+
+*   With the game in English, the bot could miss the wall row in the upgrade list or give up at the upgrade confirmation. Fixed.
+
+## 0.1-1231d (2027-01-02)
+
+*   The bot could get stuck on the piggy bank rewards screen at the start of the month. It now recognizes the screen and taps Continue.
+*   If a reward screen stops responding, the bot reopens the game by itself.
+
 ## 0.1-1231c (2027-01-02)
 
 *   During the card event, the card pack shown after a battle now opens faster, so the bot gets back to the village and the next battle sooner.
